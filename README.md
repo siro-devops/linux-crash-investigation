@@ -152,7 +152,7 @@ below it so the kernel reclaims (throttles) before it kills, and capped the work
 concurrency so peak is bounded by configuration rather than by traffic. Added an alert on
 `memory.current` crossing 80% of `MemoryHigh`.
 
-**Verification.** Replayed the peak traffic pattern — no OOM entries in `dmesg`, `MemoryHigh`
+**Verification.** Replayed the peak traffic pattern, no OOM entries in `dmesg`, `MemoryHigh`
 throttling observed as intended, `memory.current` returns to baseline after the burst, and
 the alert fires during a deliberate synthetic load test.
 
